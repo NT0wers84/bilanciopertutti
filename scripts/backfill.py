@@ -170,7 +170,7 @@ def riestrai_regex(max_atti: int, tutte: bool = False, incerti: bool = False) ->
                           "durata_anni", "importo_primo_anno", "iva_inclusa",
                           "cig", "categoria", "missione_bdap", "capitolo_bilancio",
                           "descrizione_sintetica", "tipo_atto", "estrazione",
-                          "e_rimodulazione"):
+                          "e_rimodulazione", "regola_importo", "importo_incerto"):
                 s[campo] = dati.get(campo)
             s["versione_estrazione"] = VERSIONE_ESTRAZIONE
             s["testo_disponibile"] = True

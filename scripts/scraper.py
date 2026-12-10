@@ -17,7 +17,8 @@ from pathlib import Path
 from datetime import datetime
 
 import portale
-from estrattore import estrai_dati, categoria_da_settore, verifica_groq
+from estrattore import (estrai_dati, categoria_da_settore, verifica_groq,
+                        e_non_beneficiario)
 
 logging.basicConfig(
     level=logging.INFO,
@@ -32,12 +33,45 @@ NUOVE_JSON = DATA_DIR / "nuove_spese.json"
 
 
 def carica_archivio() -> list[dict]:
-    if SPESE_JSON.exists():
-        try:
-            return json.loads(SPESE_JSON.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            log.error("spese.json corrotto: riparto da archivio vuoto (il file resta su git)")
-    return []
+    # Un archivio illeggibile ferma il run. Ripartire da una lista vuota
+    # voleva dire salvare come archivio i soli atti nuovi del giorno e
+    # pubblicare uno storico troncato: meglio un workflow rosso.
+    if not SPESE_JSON.exists():
+        return []
+    try:
+        archivio = json.loads(SPESE_JSON.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        raise RuntimeError(f"{SPESE_JSON} illeggibile ({e}): run interrotto, "
+                           f"ripristina il file da git") from e
+    if not isinstance(archivio, list):
+        raise RuntimeError(f"{SPESE_JSON} non contiene un elenco di atti")
+    return archivio
+
+
+def marca_qualita(archivio: list[dict]) -> None:
+    """Segnali che il sito usa per non trarre in inganno chi legge.
+
+    - beneficiario_generico: «Fornitori diversi», l'erario… non sono
+      destinatari reali e vanno tenuti fuori dalla classifica dei beneficiari.
+    - atti_gemelli: atti con stesso importo e oggetto, possibili doppi conteggi.
+
+    Prima li calcolava solo normalizza.py, lanciato a mano: gli atti arrivati
+    nel frattempo restavano senza segnale. Qui si ricalcolano su tutto
+    l'archivio a ogni salvataggio. Il nome del beneficiario non viene toccato.
+    """
+    # Import qui e non in testa: normalizza.py configura il logging al
+    # caricamento e toglierebbe data e livello dai log del run.
+    from normalizza import marca_possibili_duplicati
+    for s in archivio:
+        nome = (s.get("beneficiario") or "").strip()
+        s["beneficiario_generico"] = bool(nome) and e_non_beneficiario(nome)
+    log_norm = logging.getLogger("normalizza")
+    livello = log_norm.level
+    log_norm.setLevel(logging.WARNING)     # l'elenco dei gemelli è per l'uso manuale
+    try:
+        marca_possibili_duplicati(archivio)
+    finally:
+        log_norm.setLevel(livello)
 
 
 def chiavi_note(archivio: list[dict]) -> set[tuple]:
@@ -75,6 +109,13 @@ def elabora_spesa(atto: dict) -> dict:
         "beneficiari_dettaglio": dati.get("beneficiari_dettaglio"),
         "importo_euro": dati["importo_euro"],
         "importo_testuale": dati.get("importo_testuale"),
+        # Con quale regola è stato letto l'importo e se quella regola era
+        # conclusiva: il sito ne ricava l'avviso «da verificare», il backfill
+        # sceglie da qui gli atti da rileggere. Senza questi due campi una
+        # cifra incerta arrivava online come se fosse sicura.
+        "regola_importo": dati.get("regola_importo"),
+        "importo_incerto": dati.get("importo_incerto"),
+        "testo_disponibile": dati.get("testo_disponibile"),
         "importo_e_pluriennale": dati.get("importo_e_pluriennale", False),
         "durata_anni": dati.get("durata_anni"),
         "importo_primo_anno": dati.get("importo_primo_anno"),
@@ -103,6 +144,7 @@ def elabora_spesa(atto: dict) -> dict:
 
 def salva(archivio: list[dict], nuove: list[dict]) -> None:
     DATA_DIR.mkdir(exist_ok=True)
+    marca_qualita(archivio)
     archivio_ordinato = sorted(
         archivio,
         key=lambda s: (s.get("data_pubblicazione") or "", s.get("numero_raw") or ""),
@@ -129,6 +171,14 @@ def main():
 
     # 1. Albo corrente
     righe = portale.scrape_griglia(portale.ALBO_URL, atti_noti=note)
+    # L'albo corrente non è mai vuoto: zero righe vuol dire che la lettura è
+    # fallita (errore HTTP sulla prima pagina, pagina di manutenzione senza
+    # tabella). Prima il run finiva verde e il sito mostrava una data di
+    # aggiornamento nuova senza che l'albo fosse stato letto. Le liquidazioni
+    # restano online quindici giorni: un guasto silenzioso le fa perdere.
+    if not righe:
+        raise RuntimeError("Albo pretorio: nessun atto letto. Portale "
+                           "irraggiungibile o pagina cambiata: run interrotto.")
 
     # 2. Solo spese, solo nuove, dedup interno (il portale pubblica doppioni)
     viste: set[tuple] = set()

@@ -45,12 +45,20 @@ jobs:
       - name: Esegui scraper
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        # Tre tentativi, poi il passo DEVE fallire: prima il ciclo finiva con
+        # lo «sleep» riuscito, il job restava verde, il sito riceveva una data
+        # di aggiornamento nuova e Telegram ripubblicava le spese del giorno
+        # prima (nuove_spese.json è quello dell'ultimo run riuscito).
         run: |
           for i in 1 2 3; do
-            python scripts/scraper.py && break
-            echo "Tentativo $i fallito, riprovo tra 60 secondi..."
-            sleep 60
+            python scripts/scraper.py && exit 0
+            if [ "$i" -lt 3 ]; then
+              echo "Tentativo $i fallito, riprovo tra 60 secondi..."
+              sleep 60
+            fi
           done
+          echo "::error::Scraper fallito tre volte: sito e Telegram non vengono aggiornati."
+          exit 1
 
       - name: Aggiorna dati del sito
         run: python scripts/genera_sito.py

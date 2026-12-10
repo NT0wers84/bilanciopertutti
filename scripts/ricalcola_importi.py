@@ -88,14 +88,14 @@ def _aggiorna_creditori(spesa: dict, testo: str, cambi: list) -> None:
     spesa["beneficiari_dettaglio"] = creditori if len(nomi) > 1 else None
 
 
-def ricalcola(spese: list[dict]) -> tuple[list, list]:
+def ricalcola(spese: list[dict]) -> tuple[list, list, list, list]:
     """Rilegge gli importi dai testi in archivio.
 
     Restituisce due liste distinte, perché sono due cose diverse: gli importi
     che CAMBIANO valore, e quelli che restano identici ma smettono di essere
     dubbi perché una regola conclusiva ora li conferma.
     """
-    cambi, confermati, beneficiari = [], [], []
+    cambi, confermati, beneficiari, completati_incerti = [], [], [], []
     for s in spese:
         testo = leggi_testo(s["id"])
         if not testo:
@@ -118,6 +118,14 @@ def ricalcola(spese: list[dict]) -> tuple[list, list]:
             continue
         vecchio, vecchia_regola = s.get("importo_euro"), s.get("regola_importo")
         if nuovo == vecchio:
+            # Atti salvati dallo scraper giornaliero prima che conservasse la
+            # regola: l'importo è giusto ma manca l'avviso. Si completa.
+            if s.get("regola_importo") is None:
+                s["regola_importo"] = regola
+                s["importo_incerto"] = incerto
+                if incerto:
+                    completati_incerti.append(s)
+                continue
             # Stesso importo, ma una regola conclusiva dove prima non c'era:
             # l'atto non ha più bisogno dell'avviso «da verificare». Il numero
             # non cambia, cambia quanto ne siamo sicuri.
@@ -147,7 +155,7 @@ def ricalcola(spese: list[dict]) -> tuple[list, list]:
         s["importo_euro"] = nuovo
         s["regola_importo"] = regola
         s["importo_incerto"] = incerto
-    return cambi, confermati, beneficiari
+    return cambi, confermati, beneficiari, completati_incerti
 
 
 def main() -> int:
@@ -175,7 +183,14 @@ def main() -> int:
         log.info("")
         spese = [s for s in spese if s not in fuori]
 
-    cambi, confermati, beneficiari = ricalcola(spese)
+    cambi, confermati, beneficiari, completati_incerti = ricalcola(spese)
+    if completati_incerti:
+        log.info(f"AVVISI RECUPERATI: {len(completati_incerti)} importi letti con una "
+                 f"regola non conclusiva erano online senza «da verificare»")
+        for s in completati_incerti:
+            log.info(f"  n.{s['numero_raw']:10} {s['importo_euro']:>14,.2f} €  "
+                     f"[{s['regola_importo']}]")
+        log.info("")
     log.info(f"IMPORTI CAMBIATI: {len(cambi)} su {len(spese)} atti\n")
     for s, vecchio, vr, nuovo, nr in sorted(cambi, key=lambda c: -(c[3] or 0)):
         v = "vuoto" if vecchio is None else f"{vecchio:,.2f}"

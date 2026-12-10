@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Come siamo messi — Conti in chiaro, Pieve Emanuele</title>
 <meta name="description" content="Il Comune di Pieve Emanuele a confronto con i comuni simili: spesa rispetto al fabbisogno standard, livello dei servizi, capacità fiscale, debito e cassa. Dati ufficiali OpenCivitas, MEF e BDAP.">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" integrity="sha512-CQBWl4fJHWbryGE+Pc7UAxWMUMNMWzWxF4SQo9CgkJIN1kx6djDQZjh3Y8SZ1d+6I+1zze6Z7kHXO7q3UyZAWw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
@@ -78,6 +78,9 @@
     border-radius: 8px; text-decoration: none; }
   .telegram-cta a:hover { opacity: .9; }
   .telegram-cta svg { width: 16px; height: 16px; }
+  /* Tabelle larghe: su telefono scorrono dentro il loro riquadro invece di
+     allargare tutta la pagina */
+  .scorri { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
 </style>
 </head>
 <body>
@@ -191,7 +194,7 @@ function bloccoPerche(d) {
       basso dei sei comuni. Il modello dichiara da cosa è composto: la somma dei fattori qui
       sotto ricostruisce esattamente quella cifra.</div>
     <div class="card">
-      <table><thead><tr><th>Fattore considerato dal modello</th><th>Pieve</th>
+      <div class="scorri"><table><thead><tr><th>Fattore considerato dal modello</th><th>Pieve</th>
         <th>Media dell'ambito</th><th>Differenza</th></tr></thead><tbody>
         ${sc.filter(v => Math.abs(v.scarto) >= 0.2).map(v => `<tr>
           <td>${esc(v.determinante)}</td>
@@ -199,7 +202,7 @@ function bloccoPerche(d) {
           <td class="${v.scarto < 0 ? "sotto" : "sopra"}">${v.scarto > 0 ? "+" : ""}${dec(v.scarto)} €</td></tr>`).join("")}
         <tr style="font-weight:700"><td>Totale</td><td colspan="2"></td>
           <td class="sotto">${dec(gap)} €</td></tr>
-      </tbody></table>
+      </tbody></table></div>
     </div>
     <div class="spiegazione"><strong>Due fattori su undici, e nessuno dei due è il reddito.</strong>
       Il modello non guarda affatto al reddito dei residenti: usa l'indice di deprivazione
@@ -252,7 +255,7 @@ function bloccoFunzioni(d) {
       fondamentale</strong> dicono dove: due funzioni su sei spiegano quasi tutto.</div>
     <div class="card"><div class="grafico alto"><canvas id="g-funzioni"></canvas></div></div>
     <div class="card">
-      <table><thead><tr><th>Funzione</th><th>Spesa storica</th><th>Fabbisogno</th>
+      <div class="scorri"><table><thead><tr><th>Funzione</th><th>Spesa storica</th><th>Fabbisogno</th>
         <th>Scarto</th><th>In %</th><th>Quota dello scarto</th>
         <th>Servizi vs media</th></tr></thead><tbody>
         ${righe.map(r => {
@@ -265,7 +268,7 @@ function bloccoFunzioni(d) {
           <td class="${r.servizi_pct == null ? "" : r.servizi_pct < 0 ? "sopra" : "sotto"}">${
             r.servizi_pct == null ? "non pubblicato" : pct(r.servizi_pct)}</td></tr>`;
         }).join("")}
-      </tbody></table>
+      </tbody></table></div>
     </div>
     <div class="spiegazione"><strong>Due funzioni spiegano il 98% dello scarto.</strong>
       Il <strong>sociale e gli asili nido</strong> pesano per ${eurC(soc.scarto_euro)}
@@ -282,7 +285,7 @@ function bloccoFunzioni(d) {
     <div class="sottotitolo">È la voce che pesa di più: vale la pena guardare come è composta,
       prima di trarne conclusioni.</div>
     <div class="card">
-      <table><thead><tr><th>Indicatore</th><th>Pieve Emanuele</th>
+      <div class="scorri"><table><thead><tr><th>Indicatore</th><th>Pieve Emanuele</th>
         <th>Resto dell'ambito (min–max)</th></tr></thead><tbody>
         ${Object.entries(ds.etichette || {}).map(([k, et]) => {
           const vals = altri.map(([, v]) => v[k]).filter(v => v != null);
@@ -293,7 +296,7 @@ function bloccoFunzioni(d) {
             <td${fuori ? ' style="font-weight:700"' : ''}>${n(pv[k])}</td>
             <td>${n(Math.min(...vals))} – ${n(Math.max(...vals))}</td></tr>`;
         }).join("")}
-      </tbody></table>
+      </tbody></table></div>
     </div>
     <div class="spiegazione"><strong>Contributi in denaro invece di servizi.</strong>
       ${(() => {
@@ -395,13 +398,13 @@ async function avvia() {
       Pieve Emanuele spende stabilmente di più.</div>
     <div class="card"><div class="grafico alto"><canvas id="g-fabbisogni"></canvas></div></div>
     <div class="card">
-      <table><thead><tr><th>Anno</th><th>Spesa storica</th><th>Fabbisogno</th>
+      <div class="scorri"><table><thead><tr><th>Anno</th><th>Spesa storica</th><th>Fabbisogno</th>
         <th>Scarto</th><th>Servizi vs simili</th></tr></thead><tbody>
         ${d.fabbisogni.serie.map(r => `<tr>
           <td>${r.anno}</td><td>${eur(r.storica)}</td><td>${eur(r.standard)}</td>
           <td class="sopra">${pct(r.scarto_pct)}</td>
           <td class="${r.servizi_pct < 0 ? "sopra" : "sotto"}">${pct(r.servizi_pct)}</td></tr>`).join("")}
-      </tbody></table>
+      </tbody></table></div>
     </div>
     <div class="spiegazione"><strong>Come si legge.</strong> In tutti e sette i rilevamenti
       la spesa supera il fabbisogno. Dal 2021 il livello dei servizi scende sotto la media
@@ -419,7 +422,7 @@ async function avvia() {
       media dei comuni di pari dimensione.</div>
     <div class="card"><div class="grafico alto"><canvas id="g-vicini"></canvas></div></div>
     <div class="card">
-      <table><thead><tr><th>Comune</th><th>Spesa</th><th>Per abitante</th>
+      <div class="scorri"><table><thead><tr><th>Comune</th><th>Spesa</th><th>Per abitante</th>
         <th>Scarto dal fabbisogno</th><th>Servizi vs media</th></tr></thead><tbody>
         ${d.comuni_vicini_2022.comuni.slice().sort((a,b) => b.scarto_pct - a.scarto_pct)
           .map(c => `<tr${c.evidenzia ? ' style="background:#EEF3FD;font-weight:600"' : ''}>
@@ -427,7 +430,7 @@ async function avvia() {
           <td>${c.pro_capite.toLocaleString("it-IT",{minimumFractionDigits:2,maximumFractionDigits:2})} €</td>
           <td class="${c.scarto_pct > 15 ? "sopra" : ""}">${pct(c.scarto_pct)}</td>
           <td class="${c.servizi_pct < 0 ? "sopra" : "sotto"}">${pct(c.servizi_pct)}</td></tr>`).join("")}
-      </tbody></table>
+      </tbody></table></div>
     </div>
     <div class="spiegazione"><strong>Il confronto più istruttivo di questa pagina.</strong>
       Spendere sopra il fabbisogno non porta automaticamente a servizi peggiori né migliori:
@@ -443,7 +446,7 @@ async function avvia() {
       ${esc(d.composizione_spesa_2022.gruppo_confronto)}.</div>
     <div class="card"><div class="grafico"><canvas id="g-composizione"></canvas></div></div>
     <div class="card">
-      <table><thead><tr><th>Voce</th><th>Pieve €</th><th>Pieve %</th>
+      <div class="scorri"><table><thead><tr><th>Voce</th><th>Pieve €</th><th>Pieve %</th>
         <th>Mediana simili</th><th>Scarto</th></tr></thead><tbody>
         ${d.composizione_spesa_2022.voci.map(v => {
           const s = v.pieve_pct - v.mediana_pct;
@@ -452,7 +455,7 @@ async function avvia() {
             <td>${v.mediana_pct.toLocaleString("it-IT",{minimumFractionDigits:1})}%</td>
             <td class="${s > 0 ? "sopra" : "sotto"}">${pct(s)} punti</td></tr>`;
         }).join("")}
-      </tbody></table>
+      </tbody></table></div>
     </div>
     <div class="spiegazione"><strong>Il personale non è il problema.</strong>
       Pieve Emanuele spende in stipendi una quota <em>inferiore</em> alla mediana dei comuni

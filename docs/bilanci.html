@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bilanci — Conti in chiaro, Pieve Emanuele</title>
 <meta name="description" content="I bilanci del Comune di Pieve Emanuele dal 2016 a oggi: previsioni, impegni e pagamenti per missione, dai dati ufficiali OpenBDAP.">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" integrity="sha512-CQBWl4fJHWbryGE+Pc7UAxWMUMNMWzWxF4SQo9CgkJIN1kx6djDQZjh3Y8SZ1d+6I+1zze6Z7kHXO7q3UyZAWw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
@@ -86,6 +86,9 @@
     border-radius: 8px; text-decoration: none; }
   .telegram-cta a:hover { opacity: .9; }
   .telegram-cta svg { width: 16px; height: 16px; }
+  /* Tabelle larghe: su telefono scorrono dentro il loro riquadro invece di
+     allargare tutta la pagina */
+  .scorri { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
 </style>
 </head>
 <body>
@@ -133,13 +136,13 @@
   </div>
 
   <h2 class="sezione">Le missioni in dettaglio — <span id="titolo-anno-2"></span></h2>
-  <table class="missioni">
+  <div class="scorri"><table class="missioni">
     <thead><tr>
       <th>Missione</th><th>Prev. definitiva</th><th>Impegni</th>
       <th>Pagamenti</th><th>% impegnato</th>
     </tr></thead>
     <tbody id="tabella-missioni"></tbody>
-  </table>
+  </table></div>
 </main>
 
 <footer>
@@ -240,6 +243,17 @@ function aggiorna() {
 }
 
 function nuovoGrafico(id, config) {
+  // Senza la libreria dei grafici si perde il grafico, non la tabella sotto
+  if (typeof Chart === "undefined") {
+    const tela = document.getElementById(id);
+    tela.style.display = "none";
+    if (!tela.parentElement.querySelector(".grafico-assente"))
+      tela.parentElement.insertAdjacentHTML("beforeend",
+        '<div class="grafico-assente" style="padding:30px 10px;text-align:center;' +
+        'color:var(--grigio)">Grafico non disponibile: la libreria dei grafici non ' +
+        "si è caricata. La tabella qui sotto riporta gli stessi dati.</div>");
+    return;
+  }
   if (grafici[id]) grafici[id].destroy();
   grafici[id] = new Chart(document.getElementById(id), config);
 }

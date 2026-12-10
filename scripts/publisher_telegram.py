@@ -73,7 +73,7 @@ def spiega_importo(s: dict) -> str:
 
     note = []
     if s.get("tipo_atto") == "liquidazione":
-        note.append("soldi effettivamente pagati")
+        note.append("somma liquidata: dovuta al fornitore, il bonifico segue")
     else:
         note.append("somma impegnata, il pagamento avverrà dopo")
 

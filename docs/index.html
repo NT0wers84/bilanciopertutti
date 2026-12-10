@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" integrity="sha512-CQBWl4fJHWbryGE+Pc7UAxWMUMNMWzWxF4SQo9CgkJIN1kx6djDQZjh3Y8SZ1d+6I+1zze6Z7kHXO7q3UyZAWw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <style>
   :root {
     --blu: #1B4FCA; --blu-scuro: #123785; --verde: #0E7C5B;
@@ -175,7 +175,7 @@
     <p class="cap">Monitoraggio civico indipendente</p>
     <h1>Conti in chiaro</h1>
     <p class="sub">Pieve Emanuele</p>
-    <p class="desc">Ogni euro che il Comune impegna o paga, letto automaticamente
+    <p class="desc">Ogni euro che il Comune impegna o liquida, letto automaticamente
        dagli atti dell'albo pretorio e spiegato in parole semplici. Progetto civico
        indipendente, non affiliato al Comune di Pieve Emanuele.</p>
     <span class="badge-agg" id="badge-agg">caricamento…</span>
@@ -201,7 +201,7 @@
 
   <div class="grafici">
     <div class="grafico-card largo">
-      <h3>Spesa per mese <span class="suggerimento">— clicca su una barra o una
+      <h3>Spesa per mese di pubblicazione dell'atto <span class="suggerimento">— clicca su una barra o una
         fetta per vedere solo quelle spese nell'elenco sotto</span></h3>
       <div class="grafico-contenitore"><canvas id="grafico-mensile"></canvas></div>
     </div>
@@ -217,7 +217,7 @@
 
   <h2 class="sezione">Le spese, una per una</h2>
   <div class="viste" id="viste">
-    <button data-vista="liquidazione" class="attiva">Soldi usciti
+    <button data-vista="liquidazione" class="attiva">Spese liquidate
       <span class="conteggio-vista" id="cnt-liquidazione"></span></button>
     <button data-vista="determinazione">Spese impegnate
       <span class="conteggio-vista" id="cnt-determinazione"></span></button>
@@ -265,7 +265,7 @@ let SIOPE = null;   // pagamenti di cassa mensili del Comune, da SIOPE
 let filtrate = [];
 let pagina = 0;
 let grafici = {};
-let vista = "liquidazione";   // vista predefinita: i soldi realmente usciti
+let vista = "liquidazione";   // vista predefinita: le somme liquidate ai fornitori
 
 // Formato italiano: punto per le migliaia, SEMPRE due decimali (1.234,50 €).
 // useGrouping:"always" è necessario perché la locale it-IT di default NON
@@ -394,15 +394,19 @@ function costruisciFiltri() {
 }
 
 const SPIEGA = {
-  liquidazione: "<strong>Soldi usciti.</strong> Le liquidazioni sono i pagamenti " +
-    "effettivi: il Comune ha ricevuto la fattura, verificato il servizio e " +
-    "autorizzato il bonifico. Qui vedi i soldi che hanno davvero lasciato le casse comunali.",
+  // Liquidazione ≠ pagamento (art. 184-185 TUEL): la liquidazione stabilisce
+  // quanto è dovuto e a chi, il pagamento parte dopo con il mandato al
+  // tesoriere. Le uscite di cassa vere le dice SIOPE, non l'albo.
+  liquidazione: "<strong>Spese liquidate.</strong> Con la liquidazione il Comune " +
+    "verifica la fattura e il servizio reso e stabilisce quanto deve pagare e a chi. " +
+    "Il pagamento vero e proprio segue con il mandato al tesoriere. Il grafico " +
+    "colloca ogni atto nel mese in cui è stato pubblicato, non in quello del bonifico.",
   determinazione: "<strong>Spese impegnate.</strong> Le determinazioni contabili " +
     "vincolano una somma del bilancio a un fornitore o a un progetto: sono promesse " +
-    "di spesa, non pagamenti. Il pagamento arriverà dopo, con una liquidazione.",
-  "": "<strong>Tutto insieme.</strong> Attenzione: sommare impegni e pagamenti conta " +
-    "due volte la stessa spesa (prima impegnata, poi pagata). Per capire quanto è " +
-    "davvero uscito guarda \"Soldi usciti\".",
+    "di spesa, non pagamenti. Prima di pagare serve una liquidazione.",
+  "": "<strong>Tutto insieme.</strong> Attenzione: sommare impegni e liquidazioni può " +
+    "contare due volte la stessa spesa (prima impegnata, poi liquidata). Per le somme " +
+    "dovute ai fornitori guarda \"Spese liquidate\".",
 };
 
 function filtroComune(s) {
@@ -440,7 +444,7 @@ function applicaFiltri() {
   disegnaFeed();
 }
 
-// Nella vista dei pagamenti la serie mensile parte più tardi dell'anno, e non
+// Nella vista delle liquidazioni la serie mensile parte più tardi dell'anno, e non
 // perché il Comune non abbia pagato: le liquidazioni escono dall'albo dopo
 // quindici giorni, quindi quelle anteriori all'avvio di questo monitoraggio
 // non sono più recuperabili da nessuna fonte pubblica. Le determinazioni
@@ -454,17 +458,19 @@ function avvisoLacuna() {
   const primaDet = det.reduce((a, s) => s.data_pubblicazione < a ? s.data_pubblicazione : a, "9999");
   if (primaLiq.slice(0, 7) <= primaDet.slice(0, 7)) return "";
   return `<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--bordo)">
-    <strong>Perché i pagamenti iniziano da ${mesiEsteso(primaLiq.slice(0, 7))}.</strong>
+    <strong>Perché le liquidazioni iniziano da ${mesiEsteso(primaLiq.slice(0, 7))}.</strong>
     Il Comune pubblica le liquidazioni all'albo per quindici giorni, poi le ritira:
     quelle precedenti non sono più consultabili sul portale e non è stato possibile
     recuperarle. Le spese impegnate, che restano pubblicate per anni, partono invece
-    da ${mesiEsteso(primaDet.slice(0, 7))}. Da qui in avanti i pagamenti vengono
-    archiviati ogni giorno, testo dell'atto compreso.${SIOPE ? `
+    da ${mesiEsteso(primaDet.slice(0, 7))}. Da qui in avanti le liquidazioni vengono
+    archiviate ogni giorno, testo dell'atto compreso.${SIOPE ? `
     <br><br>La <strong>linea</strong> del grafico mostra i pagamenti di cassa del Comune
     registrati da SIOPE (Ragioneria generale dello Stato), mese per mese, anche dove l'albo
     non ha più le liquidazioni: dice quanto è uscito, non a chi né per cosa. Sono escluse la
     restituzione delle anticipazioni di tesoreria e le partite di giro, che non sono spesa.
-    Linea e barre non si sommano: sono gli stessi soldi visti da due lati.` : ""}</div>`;
+    Linea e barre non si sommano e non vanno confrontate mese per mese: le barre contano
+    le liquidazioni pubblicate all'albo in quel mese, che vengono pagate dopo; la linea tutti
+    i pagamenti di cassa del Comune nello stesso mese, anche quelli senza un atto all'albo.` : ""}</div>`;
 }
 
 function azzeraSelezione() { selezione = null; applicaFiltri(); }
@@ -490,8 +496,8 @@ function aggiornaKpi() {
   const totaleAnnuo = conImporto.reduce((t, s) => t + quotaAnnua(s), 0);
   const nPluri = conImporto.filter(s => s.importo_e_pluriennale && s.durata_anni).length;
   const nIncerti = conImporto.filter(s => s.importo_incerto).length;
-  const etichettaTot = vista === "liquidazione" ? "usciti dalle casse comunali"
-    : vista === "determinazione" ? "impegnati (non ancora pagati)" : "totale (impegni + pagamenti)";
+  const etichettaTot = vista === "liquidazione" ? "liquidati negli atti (somme dovute ai fornitori)"
+    : vista === "determinazione" ? "impegnati negli atti" : "totale (impegni + liquidazioni)";
 
   document.getElementById("kpi").innerHTML = `
     <div class="card"><div class="valore">${eurCompatto(totaleAnnuo)}</div>
@@ -516,6 +522,20 @@ const PALETTE = ["#1B4FCA","#0E7C5B","#B3372B","#B08A00","#6B4FA1","#0E7C9B",
 let selezione = null;
 
 function nuovoGrafico(id, config, chiavi, tipoSelezione) {
+  // Se la libreria dei grafici non arriva (CDN bloccata, rete lenta, controllo
+  // di integrità fallito) si perde il grafico, non la pagina: prima l'errore
+  // fermava anche l'elenco delle spese e compariva «in attesa del primo
+  // aggiornamento» con i dati già caricati.
+  if (typeof Chart === "undefined") {
+    const tela = document.getElementById(id);
+    tela.style.display = "none";
+    if (!tela.parentElement.querySelector(".grafico-assente"))
+      tela.parentElement.insertAdjacentHTML("beforeend",
+        '<div class="vuoto grafico-assente" style="padding:30px 10px">Grafico non ' +
+        "disponibile: la libreria dei grafici non si è caricata. L'elenco delle " +
+        "spese qui sotto resta consultabile.</div>");
+    return;
+  }
   if (grafici[id]) grafici[id].destroy();
   if (chiavi && tipoSelezione) {
     config.options = config.options || {};
@@ -584,7 +604,7 @@ function aggiornaGrafici() {
     if (m) mesi[m] = (mesi[m] || 0) + quota(s);
   });
   // Pagamenti di cassa SIOPE: tutti i mesi, anche quelli in cui l'albo non ha
-  // più le liquidazioni. Si mostrano solo nella vista dei pagamenti e senza
+  // più le liquidazioni. Si mostrano solo nella vista delle liquidazioni e senza
   // filtri, perché sono il totale del Comune: accanto a una sola categoria o a
   // un solo beneficiario sarebbero un confronto falso. Non si sommano alle
   // barre: sono gli stessi soldi visti dalla cassa invece che dagli atti.
@@ -659,7 +679,7 @@ function disegnaFeed() {
   feed.innerHTML = blocco.map(s => {
     const liq = s.tipo_atto === "liquidazione";
     const tipoTag = liq
-      ? '<span class="tag liquidazione">Liquidazione · soldi usciti</span>'
+      ? '<span class="tag liquidazione">Liquidazione · somma dovuta</span>'
       : '<span class="tag determinazione">Determinazione · spesa impegnata</span>';
 
     const voci = Array.isArray(s.beneficiari_dettaglio) ? s.beneficiari_dettaglio : [];

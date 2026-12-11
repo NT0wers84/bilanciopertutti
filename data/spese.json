@@ -1,5 +1,50 @@
 [
  {
+  "id": "liquidazione-2528-2026",
+  "numero_raw": "2026/2528",
+  "numero": "2528",
+  "anno": 2026,
+  "tipo_atto": "liquidazione",
+  "data_pubblicazione": "2026-12-10",
+  "oggetto": "DETERMINAZIONE DI LIQUIDAZIONE DUPLICAZIONE BONIFICO DI RIVERSAMENTO INCASSI CBILL ALLA MONTE DEI PASCHI DI SIENA",
+  "beneficiario": "MONTE DEI PASCHI DI SIENA",
+  "n_beneficiari": 1,
+  "beneficiari_dettaglio": [
+   {
+    "nome": "Monte dei Paschi di Siena",
+    "importo": 139.1
+   }
+  ],
+  "importo_euro": 139.1,
+  "importo_testuale": "139,10",
+  "regola_importo": "importo complessivo",
+  "importo_incerto": false,
+  "testo_disponibile": true,
+  "importo_e_pluriennale": false,
+  "durata_anni": null,
+  "importo_primo_anno": null,
+  "iva_inclusa": null,
+  "cig": null,
+  "e_rimodulazione": false,
+  "categoria": "Polizia locale e sicurezza",
+  "categoria_da_settore": true,
+  "proponente": "POLIZIA LOCALE",
+  "classifica": "PREVENZIONE ED EDUCAZIONE STRADALE",
+  "dirigente": "Dott. Marco Cantoni",
+  "pubblicato_fino_al": "25/12/2026",
+  "missione_bdap": 1,
+  "capitolo_bilancio": null,
+  "descrizione_sintetica": "Il Comune paga 139,10 € al Monte dei Paschi di Siena per rimborsare un bonifico duplicato.",
+  "url_atto": "https://pieveemanuele.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/5859508",
+  "estrazione": "groq",
+  "versione_estrazione": 4,
+  "caratteri_testo": 8797,
+  "fonte": "albo",
+  "data_elaborazione": "2026-12-11 07:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
+ },
+ {
   "id": "liquidazione-2525-2026",
   "numero_raw": "2026/2525",
   "numero": "2525",
@@ -32,7 +77,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6442,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:49"
+  "data_elaborazione": "2026-12-10 05:49",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2524-2026",
@@ -84,7 +131,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 13042,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:49"
+  "data_elaborazione": "2026-12-10 05:49",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2523-2026",
@@ -119,7 +168,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6963,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:50"
+  "data_elaborazione": "2026-12-10 05:50",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2522-2026",
@@ -154,7 +205,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8832,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:50"
+  "data_elaborazione": "2026-12-10 05:50",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2520-2026",
@@ -189,7 +242,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8906,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:51"
+  "data_elaborazione": "2026-12-10 05:51",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2519-2026",
@@ -224,7 +279,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8835,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:51"
+  "data_elaborazione": "2026-12-10 05:51",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2518-2026",
@@ -259,7 +316,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10218,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:52"
+  "data_elaborazione": "2026-12-10 05:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2517-2026",
@@ -294,7 +353,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10428,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:53"
+  "data_elaborazione": "2026-12-10 05:53",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2516-2026",
@@ -329,7 +390,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9208,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:53"
+  "data_elaborazione": "2026-12-10 05:53",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2502-2026",
@@ -364,7 +427,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12567,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:53"
+  "data_elaborazione": "2026-12-10 05:53",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2501-2026",
@@ -404,7 +469,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11060,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-10 05:54"
+  "data_elaborazione": "2026-12-10 05:54",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2497-2026",
@@ -439,7 +506,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8601,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:38"
+  "data_elaborazione": "2026-12-04 22:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2485-2026",
@@ -479,7 +548,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8614,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:38"
+  "data_elaborazione": "2026-12-04 22:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2484-2026",
@@ -519,7 +590,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 5600,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:38"
+  "data_elaborazione": "2026-12-04 22:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2483-2026",
@@ -559,7 +632,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7303,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:39"
+  "data_elaborazione": "2026-12-04 22:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2482-2026",
@@ -599,7 +674,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9910,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:39"
+  "data_elaborazione": "2026-12-04 22:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2481-2026",
@@ -639,7 +716,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7819,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:40"
+  "data_elaborazione": "2026-12-04 22:40",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2480-2026",
@@ -683,7 +762,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10314,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:41"
+  "data_elaborazione": "2026-12-04 22:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2479-2026",
@@ -723,7 +804,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7975,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:41"
+  "data_elaborazione": "2026-12-04 22:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2478-2026",
@@ -758,7 +841,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12324,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:41"
+  "data_elaborazione": "2026-12-04 22:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2477-2026",
@@ -802,7 +887,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 13751,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-04 22:42"
+  "data_elaborazione": "2026-12-04 22:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2462-2026",
@@ -837,7 +924,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10321,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:22"
+  "data_elaborazione": "2026-12-03 17:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2461-2026",
@@ -872,7 +961,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12274,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:22"
+  "data_elaborazione": "2026-12-03 17:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2460-2026",
@@ -907,7 +998,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 16217,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:23"
+  "data_elaborazione": "2026-12-03 17:23",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2459-2026",
@@ -942,7 +1035,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11698,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:23"
+  "data_elaborazione": "2026-12-03 17:23",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2458-2026",
@@ -982,7 +1077,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18505,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:23"
+  "data_elaborazione": "2026-12-03 17:23",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2457-2026",
@@ -1017,7 +1114,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9812,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:24"
+  "data_elaborazione": "2026-12-03 17:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2446-2026",
@@ -1052,7 +1151,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9182,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:24"
+  "data_elaborazione": "2026-12-03 17:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2440-2026",
@@ -1087,7 +1188,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9335,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:25"
+  "data_elaborazione": "2026-12-03 17:25",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2439-2026",
@@ -1122,7 +1225,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10071,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:25"
+  "data_elaborazione": "2026-12-03 17:25",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2438-2026",
@@ -1157,7 +1262,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12046,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-03 17:26"
+  "data_elaborazione": "2026-12-03 17:26",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2436-2026",
@@ -1192,7 +1299,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9893,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-02 13:09"
+  "data_elaborazione": "2026-12-02 13:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2435-2026",
@@ -1227,7 +1336,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10546,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-02 13:09"
+  "data_elaborazione": "2026-12-02 13:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2434-2026",
@@ -1262,7 +1373,11 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6995,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-02 13:09"
+  "data_elaborazione": "2026-12-02 13:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/1462"
+  ]
  },
  {
   "id": "determinazione-2432-2026",
@@ -1297,7 +1412,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9313,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-02 13:10"
+  "data_elaborazione": "2026-12-02 13:10",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2429-2026",
@@ -1332,7 +1449,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12339,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-02 13:11"
+  "data_elaborazione": "2026-12-02 13:11",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2428-2026",
@@ -1372,7 +1491,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8682,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-02 13:11"
+  "data_elaborazione": "2026-12-02 13:11",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2427-2026",
@@ -1424,7 +1545,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 15779,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-02 13:11"
+  "data_elaborazione": "2026-12-02 13:11",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2425-2026",
@@ -1468,7 +1591,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8063,
   "fonte": "albo",
-  "data_elaborazione": "2026-12-02 13:12"
+  "data_elaborazione": "2026-12-02 13:12",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2415-2026",
@@ -1503,7 +1628,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7609,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-27 23:35"
+  "data_elaborazione": "2026-11-27 23:35",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2412-2026",
@@ -1543,7 +1670,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9289,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-26 23:55"
+  "data_elaborazione": "2026-11-26 23:55",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2411-2026",
@@ -1583,7 +1712,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8294,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-26 23:55"
+  "data_elaborazione": "2026-11-26 23:55",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2410-2026",
@@ -1618,7 +1749,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8386,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-26 23:56"
+  "data_elaborazione": "2026-11-26 23:56",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2409-2026",
@@ -1653,7 +1786,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9639,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-26 23:56"
+  "data_elaborazione": "2026-11-26 23:56",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2408-2026",
@@ -1688,7 +1823,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8905,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-26 23:56"
+  "data_elaborazione": "2026-11-26 23:56",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2407-2026",
@@ -1723,7 +1860,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7412,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-25 23:42"
+  "data_elaborazione": "2026-11-25 23:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2405-2026",
@@ -1758,7 +1897,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10327,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-25 23:42"
+  "data_elaborazione": "2026-11-25 23:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2403-2026",
@@ -1814,7 +1955,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8789,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-25 23:42"
+  "data_elaborazione": "2026-11-25 23:42",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2402-2026",
@@ -1849,7 +1992,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7004,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-25 23:43"
+  "data_elaborazione": "2026-11-25 23:43",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2401-2026",
@@ -1889,7 +2034,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6060,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-25 23:43"
+  "data_elaborazione": "2026-11-25 23:43",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2400-2026",
@@ -1929,7 +2076,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11713,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-25 23:44"
+  "data_elaborazione": "2026-11-25 23:44",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2398-2026",
@@ -1969,7 +2118,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8531,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 23:58"
+  "data_elaborazione": "2026-11-24 23:58",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2397-2026",
@@ -2009,7 +2160,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9199,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 23:58"
+  "data_elaborazione": "2026-11-24 23:58",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2396-2026",
@@ -2049,7 +2202,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8919,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 23:58"
+  "data_elaborazione": "2026-11-24 23:58",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2395-2026",
@@ -2089,7 +2244,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8665,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 23:59"
+  "data_elaborazione": "2026-11-24 23:59",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2392-2026",
@@ -2129,7 +2286,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 729,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:25"
+  "data_elaborazione": "2026-11-24 02:25",
+  "beneficiario_generico": false
  },
  {
   "id": "liquidazione-2391-2026",
@@ -2173,7 +2331,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7467,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:25"
+  "data_elaborazione": "2026-11-24 02:25",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2390-2026",
@@ -2213,7 +2373,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7208,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:25"
+  "data_elaborazione": "2026-11-24 02:25",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2389-2026",
@@ -2248,7 +2410,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 14091,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:25"
+  "data_elaborazione": "2026-11-24 02:25",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2388-2026",
@@ -2283,7 +2447,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 479,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:26"
+  "data_elaborazione": "2026-11-24 02:26",
+  "beneficiario_generico": false
  },
  {
   "id": "liquidazione-2380-2026",
@@ -2318,7 +2483,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 4259,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:26"
+  "data_elaborazione": "2026-11-24 02:26",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2379-2026",
@@ -2358,7 +2525,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8330,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:26"
+  "data_elaborazione": "2026-11-24 02:26",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2376-2026",
@@ -2398,7 +2567,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6700,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:27"
+  "data_elaborazione": "2026-11-24 02:27",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2375-2026",
@@ -2438,7 +2609,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8060,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:28"
+  "data_elaborazione": "2026-11-24 02:28",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2374-2026",
@@ -2473,7 +2646,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9125,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:28"
+  "data_elaborazione": "2026-11-24 02:28",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2373-2026",
@@ -2508,7 +2683,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9088,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:28"
+  "data_elaborazione": "2026-11-24 02:28",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2372-2026",
@@ -2543,7 +2720,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10011,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:29"
+  "data_elaborazione": "2026-11-24 02:29",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2371-2026",
@@ -2578,7 +2757,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9116,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-24 02:29"
+  "data_elaborazione": "2026-11-24 02:29",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2369-2026",
@@ -2618,7 +2799,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6290,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-20 22:16"
+  "data_elaborazione": "2026-11-20 22:16",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2367-2026",
@@ -2653,7 +2836,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8226,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-20 22:16"
+  "data_elaborazione": "2026-11-20 22:16",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2366-2026",
@@ -2693,7 +2878,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 5539,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-20 22:16"
+  "data_elaborazione": "2026-11-20 22:16",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2365-2026",
@@ -2728,7 +2915,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8299,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-20 22:17"
+  "data_elaborazione": "2026-11-20 22:17",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2364-2026",
@@ -2763,7 +2952,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6939,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-20 22:18"
+  "data_elaborazione": "2026-11-20 22:18",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2363-2026",
@@ -2798,7 +2989,13 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7385,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-20 22:18"
+  "data_elaborazione": "2026-11-20 22:18",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/2161",
+   "2026/1905",
+   "2026/1414"
+  ]
  },
  {
   "id": "liquidazione-2361-2026",
@@ -2833,7 +3030,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7297,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-20 22:18"
+  "data_elaborazione": "2026-11-20 22:18",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2356-2026",
@@ -2868,7 +3067,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8699,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-19 22:42"
+  "data_elaborazione": "2026-11-19 22:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2355-2026",
@@ -2903,7 +3104,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 17953,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-19 22:42"
+  "data_elaborazione": "2026-11-19 22:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2353-2026",
@@ -2967,7 +3170,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 17339,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-19 22:43"
+  "data_elaborazione": "2026-11-19 22:43",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2352-2026",
@@ -3002,7 +3207,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9390,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-18 22:38"
+  "data_elaborazione": "2026-11-18 22:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2351-2026",
@@ -3037,7 +3244,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10133,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-18 22:38"
+  "data_elaborazione": "2026-11-18 22:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2350-2026",
@@ -3072,7 +3281,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9315,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-18 22:39"
+  "data_elaborazione": "2026-11-18 22:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2349-2026",
@@ -3107,7 +3318,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 15559,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-18 22:39"
+  "data_elaborazione": "2026-11-18 22:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2348-2026",
@@ -3142,7 +3355,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12891,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-18 22:40"
+  "data_elaborazione": "2026-11-18 22:40",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2347-2026",
@@ -3177,7 +3392,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9040,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-18 22:40"
+  "data_elaborazione": "2026-11-18 22:40",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2346-2026",
@@ -3212,7 +3429,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8849,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-18 22:41"
+  "data_elaborazione": "2026-11-18 22:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2344-2026",
@@ -3252,7 +3471,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8373,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-18 22:41"
+  "data_elaborazione": "2026-11-18 22:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2343-2026",
@@ -3292,7 +3513,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8885,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-17 23:01"
+  "data_elaborazione": "2026-11-17 23:01",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2342-2026",
@@ -3332,7 +3555,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7410,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-17 23:01"
+  "data_elaborazione": "2026-11-17 23:01",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2341-2026",
@@ -3367,7 +3592,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 29623,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-17 23:01"
+  "data_elaborazione": "2026-11-17 23:01",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2340-2026",
@@ -3419,7 +3646,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10778,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-17 23:02"
+  "data_elaborazione": "2026-11-17 23:02",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2338-2026",
@@ -3467,7 +3696,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8820,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:46"
+  "data_elaborazione": "2026-11-16 23:46",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2337-2026",
@@ -3519,7 +3750,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9379,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:46"
+  "data_elaborazione": "2026-11-16 23:46",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2336-2026",
@@ -3554,7 +3787,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9838,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:47"
+  "data_elaborazione": "2026-11-16 23:47",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2335-2026",
@@ -3589,7 +3824,11 @@
   "versione_estrazione": 4,
   "caratteri_testo": 5752,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:47"
+  "data_elaborazione": "2026-11-16 23:47",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/1862"
+  ]
  },
  {
   "id": "liquidazione-2334-2026",
@@ -3624,7 +3863,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7522,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:48"
+  "data_elaborazione": "2026-11-16 23:48",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2332-2026",
@@ -3659,7 +3900,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10985,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:48"
+  "data_elaborazione": "2026-11-16 23:48",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2331-2026",
@@ -3699,7 +3942,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8461,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:49"
+  "data_elaborazione": "2026-11-16 23:49",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2330-2026",
@@ -3734,7 +3979,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9121,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:49"
+  "data_elaborazione": "2026-11-16 23:49",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2329-2026",
@@ -3774,7 +4021,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7638,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:49"
+  "data_elaborazione": "2026-11-16 23:49",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2328-2026",
@@ -3814,7 +4063,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8390,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:50"
+  "data_elaborazione": "2026-11-16 23:50",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2327-2026",
@@ -3858,7 +4109,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10497,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:50"
+  "data_elaborazione": "2026-11-16 23:50",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2326-2026",
@@ -3898,7 +4151,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10484,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:51"
+  "data_elaborazione": "2026-11-16 23:51",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2325-2026",
@@ -3933,7 +4188,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9453,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:51"
+  "data_elaborazione": "2026-11-16 23:51",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2324-2026",
@@ -3968,7 +4225,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18837,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:52"
+  "data_elaborazione": "2026-11-16 23:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2323-2026",
@@ -4003,7 +4262,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9871,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:52"
+  "data_elaborazione": "2026-11-16 23:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2322-2026",
@@ -4038,7 +4299,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 17586,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:52"
+  "data_elaborazione": "2026-11-16 23:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2321-2026",
@@ -4078,7 +4341,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11344,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:52"
+  "data_elaborazione": "2026-11-16 23:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2320-2026",
@@ -4118,7 +4383,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 14430,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:53"
+  "data_elaborazione": "2026-11-16 23:53",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2319-2026",
@@ -4153,7 +4420,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12645,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:54"
+  "data_elaborazione": "2026-11-16 23:54",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2318-2026",
@@ -4193,7 +4462,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 32328,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:54"
+  "data_elaborazione": "2026-11-16 23:54",
+  "beneficiario_generico": false
  },
  {
   "id": "determinazione-2317-2026",
@@ -4233,7 +4503,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7199,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:55"
+  "data_elaborazione": "2026-11-16 23:55",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2316-2026",
@@ -4268,7 +4540,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9192,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:55"
+  "data_elaborazione": "2026-11-16 23:55",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2315-2026",
@@ -4308,7 +4582,12 @@
   "versione_estrazione": 4,
   "caratteri_testo": 29421,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:55"
+  "data_elaborazione": "2026-11-16 23:55",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/1629",
+   "2026/1100"
+  ]
  },
  {
   "id": "liquidazione-2314-2026",
@@ -4343,7 +4622,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10735,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:56"
+  "data_elaborazione": "2026-11-16 23:56",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2313-2026",
@@ -4378,7 +4659,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11235,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:56"
+  "data_elaborazione": "2026-11-16 23:56",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2312-2026",
@@ -4413,7 +4696,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9018,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-16 23:57"
+  "data_elaborazione": "2026-11-16 23:57",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2311-2026",
@@ -4448,7 +4733,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9189,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-13 21:28"
+  "data_elaborazione": "2026-11-13 21:28",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2310-2026",
@@ -4483,7 +4770,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9054,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-13 21:28"
+  "data_elaborazione": "2026-11-13 21:28",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2309-2026",
@@ -4518,7 +4807,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12516,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-13 21:28"
+  "data_elaborazione": "2026-11-13 21:28",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2307-2026",
@@ -4553,7 +4844,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10104,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-13 21:29"
+  "data_elaborazione": "2026-11-13 21:29",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2304-2026",
@@ -4588,7 +4881,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10091,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:52"
+  "data_elaborazione": "2026-11-12 21:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2303-2026",
@@ -4623,7 +4918,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8612,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:52"
+  "data_elaborazione": "2026-11-12 21:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2302-2026",
@@ -4658,7 +4955,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8305,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:52"
+  "data_elaborazione": "2026-11-12 21:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2301-2026",
@@ -4693,7 +4992,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9008,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:53"
+  "data_elaborazione": "2026-11-12 21:53",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2300-2026",
@@ -4728,7 +5029,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9040,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:54"
+  "data_elaborazione": "2026-11-12 21:54",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2299-2026",
@@ -4763,7 +5066,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10023,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:54"
+  "data_elaborazione": "2026-11-12 21:54",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2298-2026",
@@ -4798,7 +5103,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12774,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:55"
+  "data_elaborazione": "2026-11-12 21:55",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2297-2026",
@@ -4833,7 +5140,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 13116,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:55"
+  "data_elaborazione": "2026-11-12 21:55",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2295-2026",
@@ -4868,7 +5177,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9168,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:55"
+  "data_elaborazione": "2026-11-12 21:55",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2294-2026",
@@ -4908,7 +5219,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8642,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:56"
+  "data_elaborazione": "2026-11-12 21:56",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2293-2026",
@@ -4943,7 +5256,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8586,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:56"
+  "data_elaborazione": "2026-11-12 21:56",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2292-2026",
@@ -4978,7 +5293,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8433,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-12 21:56"
+  "data_elaborazione": "2026-11-12 21:56",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2287-2026",
@@ -5018,7 +5335,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6177,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:04"
+  "data_elaborazione": "2026-11-11 22:04",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2286-2026",
@@ -5053,7 +5372,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7547,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:04"
+  "data_elaborazione": "2026-11-11 22:04",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2285-2026",
@@ -5088,7 +5409,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7667,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:04"
+  "data_elaborazione": "2026-11-11 22:04",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2284-2026",
@@ -5128,7 +5451,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6546,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:05"
+  "data_elaborazione": "2026-11-11 22:05",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2281-2026",
@@ -5168,7 +5493,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 5766,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:06"
+  "data_elaborazione": "2026-11-11 22:06",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2279-2026",
@@ -5203,7 +5530,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11538,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:06"
+  "data_elaborazione": "2026-11-11 22:06",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2278-2026",
@@ -5238,7 +5567,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10749,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:06"
+  "data_elaborazione": "2026-11-11 22:06",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2277-2026",
@@ -5273,7 +5604,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9148,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:07"
+  "data_elaborazione": "2026-11-11 22:07",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2276-2026",
@@ -5325,7 +5658,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11920,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:07"
+  "data_elaborazione": "2026-11-11 22:07",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2275-2026",
@@ -5360,7 +5695,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18801,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:08"
+  "data_elaborazione": "2026-11-11 22:08",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2274-2026",
@@ -5395,7 +5732,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12442,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:08"
+  "data_elaborazione": "2026-11-11 22:08",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2273-2026",
@@ -5430,7 +5769,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9493,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:09"
+  "data_elaborazione": "2026-11-11 22:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2271-2026",
@@ -5465,7 +5806,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 24366,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-11 22:09"
+  "data_elaborazione": "2026-11-11 22:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2270-2026",
@@ -5505,7 +5848,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 40168,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:21"
+  "data_elaborazione": "2026-11-10 21:21",
+  "beneficiario_generico": false
  },
  {
   "id": "determinazione-2268-2026",
@@ -5545,7 +5889,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8692,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:21"
+  "data_elaborazione": "2026-11-10 21:21",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2267-2026",
@@ -5580,7 +5926,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7431,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:21"
+  "data_elaborazione": "2026-11-10 21:21",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2265-2026",
@@ -5620,7 +5968,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7205,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:22"
+  "data_elaborazione": "2026-11-10 21:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2264-2026",
@@ -5660,7 +6010,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6680,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:22"
+  "data_elaborazione": "2026-11-10 21:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2263-2026",
@@ -5700,7 +6052,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11386,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:23"
+  "data_elaborazione": "2026-11-10 21:23",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2262-2026",
@@ -5735,7 +6089,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8756,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:24"
+  "data_elaborazione": "2026-11-10 21:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2261-2026",
@@ -5770,7 +6126,18 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10365,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:24"
+  "data_elaborazione": "2026-11-10 21:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/2063",
+   "2026/1903",
+   "2026/1427",
+   "2026/1236",
+   "2026/897",
+   "2026/761",
+   "2026/724",
+   "2026/711"
+  ]
  },
  {
   "id": "liquidazione-2260-2026",
@@ -5805,7 +6172,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8623,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-10 21:24"
+  "data_elaborazione": "2026-11-10 21:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2259-2026",
@@ -5840,7 +6209,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6791,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-09 23:49"
+  "data_elaborazione": "2026-11-09 23:49",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2258-2026",
@@ -5880,7 +6251,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9985,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-09 23:49"
+  "data_elaborazione": "2026-11-09 23:49",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2257-2026",
@@ -5944,7 +6317,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 13429,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 20:57"
+  "data_elaborazione": "2026-11-06 20:57",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2256-2026",
@@ -5996,7 +6371,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10918,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 20:57"
+  "data_elaborazione": "2026-11-06 20:57",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2254-2026",
@@ -6036,7 +6413,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7710,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 20:58"
+  "data_elaborazione": "2026-11-06 20:58",
+  "beneficiario_generico": false
  },
  {
   "id": "liquidazione-2252-2026",
@@ -6071,7 +6449,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 15457,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 20:58"
+  "data_elaborazione": "2026-11-06 20:58",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2251-2026",
@@ -6115,7 +6495,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7901,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 20:59"
+  "data_elaborazione": "2026-11-06 20:59",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2250-2026",
@@ -6150,7 +6532,11 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6694,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 20:59"
+  "data_elaborazione": "2026-11-06 20:59",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/1442"
+  ]
  },
  {
   "id": "liquidazione-2249-2026",
@@ -6185,7 +6571,12 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6866,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 21:00"
+  "data_elaborazione": "2026-11-06 21:00",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/1907",
+   "2026/1441"
+  ]
  },
  {
   "id": "liquidazione-2248-2026",
@@ -6220,7 +6611,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7835,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 21:01"
+  "data_elaborazione": "2026-11-06 21:01",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2247-2026",
@@ -6255,7 +6648,12 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7282,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 21:01"
+  "data_elaborazione": "2026-11-06 21:01",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/1460",
+   "2026/1416"
+  ]
  },
  {
   "id": "liquidazione-2246-2026",
@@ -6295,7 +6693,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 5549,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 21:01"
+  "data_elaborazione": "2026-11-06 21:01",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2245-2026",
@@ -6330,7 +6730,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11606,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-06 21:02"
+  "data_elaborazione": "2026-11-06 21:02",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2244-2026",
@@ -6370,7 +6772,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9198,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-05 21:30"
+  "data_elaborazione": "2026-11-05 21:30",
+  "beneficiario_generico": false
  },
  {
   "id": "determinazione-2243-2026",
@@ -6410,7 +6813,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7914,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-05 21:30"
+  "data_elaborazione": "2026-11-05 21:30",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2242-2026",
@@ -6450,7 +6855,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12153,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-05 21:30"
+  "data_elaborazione": "2026-11-05 21:30",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2241-2026",
@@ -6485,7 +6892,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6838,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-05 21:30"
+  "data_elaborazione": "2026-11-05 21:30",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2240-2026",
@@ -6525,7 +6934,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 76743,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-05 21:31"
+  "data_elaborazione": "2026-11-05 21:31",
+  "beneficiario_generico": false
  },
  {
   "id": "determinazione-2239-2026",
@@ -6565,7 +6975,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6515,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-05 21:32"
+  "data_elaborazione": "2026-11-05 21:32",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2238-2026",
@@ -6605,7 +7017,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7913,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-05 21:32"
+  "data_elaborazione": "2026-11-05 21:32",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2229-2026",
@@ -6657,7 +7071,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9195,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:08"
+  "data_elaborazione": "2026-11-03 21:08",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2228-2026",
@@ -6697,7 +7113,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7937,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:08"
+  "data_elaborazione": "2026-11-03 21:08",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2227-2026",
@@ -6732,7 +7150,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9337,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:08"
+  "data_elaborazione": "2026-11-03 21:08",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2225-2026",
@@ -6772,7 +7192,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8898,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:09"
+  "data_elaborazione": "2026-11-03 21:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2223-2026",
@@ -6812,7 +7234,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8737,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:09"
+  "data_elaborazione": "2026-11-03 21:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2222-2026",
@@ -6847,7 +7271,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9049,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:10"
+  "data_elaborazione": "2026-11-03 21:10",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2221-2026",
@@ -6882,7 +7308,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8918,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:10"
+  "data_elaborazione": "2026-11-03 21:10",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2220-2026",
@@ -6917,7 +7345,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8916,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:11"
+  "data_elaborazione": "2026-11-03 21:11",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2219-2026",
@@ -6952,7 +7382,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8361,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:11"
+  "data_elaborazione": "2026-11-03 21:11",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2217-2026",
@@ -6992,7 +7424,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11562,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-03 21:11"
+  "data_elaborazione": "2026-11-03 21:11",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2214-2026",
@@ -7027,7 +7461,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11621,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:09"
+  "data_elaborazione": "2026-11-02 23:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2213-2026",
@@ -7062,7 +7498,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 21228,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:09"
+  "data_elaborazione": "2026-11-02 23:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2211-2026",
@@ -7102,7 +7540,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11320,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:09"
+  "data_elaborazione": "2026-11-02 23:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2210-2026",
@@ -7142,7 +7582,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9911,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:10"
+  "data_elaborazione": "2026-11-02 23:10",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2209-2026",
@@ -7177,7 +7619,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7633,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:10"
+  "data_elaborazione": "2026-11-02 23:10",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2208-2026",
@@ -7217,7 +7661,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11909,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:11"
+  "data_elaborazione": "2026-11-02 23:11",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2207-2026",
@@ -7257,7 +7703,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8625,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:11"
+  "data_elaborazione": "2026-11-02 23:11",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2206-2026",
@@ -7313,7 +7761,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10684,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:12"
+  "data_elaborazione": "2026-11-02 23:12",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2205-2026",
@@ -7353,7 +7803,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10746,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:12"
+  "data_elaborazione": "2026-11-02 23:12",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2204-2026",
@@ -7388,7 +7840,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9272,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:13"
+  "data_elaborazione": "2026-11-02 23:13",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2203-2026",
@@ -7423,7 +7877,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12030,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:13"
+  "data_elaborazione": "2026-11-02 23:13",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2202-2026",
@@ -7463,7 +7919,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7383,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:14"
+  "data_elaborazione": "2026-11-02 23:14",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2201-2026",
@@ -7498,7 +7956,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9347,
   "fonte": "albo",
-  "data_elaborazione": "2026-11-02 23:14"
+  "data_elaborazione": "2026-11-02 23:14",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2199-2026",
@@ -7538,7 +7998,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11284,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 19:58"
+  "data_elaborazione": "2026-10-30 19:58",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2196-2026",
@@ -7578,7 +8040,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7758,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 19:58"
+  "data_elaborazione": "2026-10-30 19:58",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2195-2026",
@@ -7618,7 +8082,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7362,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 19:58"
+  "data_elaborazione": "2026-10-30 19:58",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2194-2026",
@@ -7653,7 +8119,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 19223,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 19:59"
+  "data_elaborazione": "2026-10-30 19:59",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2193-2026",
@@ -7693,7 +8161,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 17045,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 19:59"
+  "data_elaborazione": "2026-10-30 19:59",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2192-2026",
@@ -7733,7 +8203,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11070,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 20:00"
+  "data_elaborazione": "2026-10-30 20:00",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2191-2026",
@@ -7773,7 +8245,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7496,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 20:00"
+  "data_elaborazione": "2026-10-30 20:00",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2190-2026",
@@ -7813,7 +8287,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18897,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 20:00"
+  "data_elaborazione": "2026-10-30 20:00",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2189-2026",
@@ -7853,7 +8329,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7412,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 20:01"
+  "data_elaborazione": "2026-10-30 20:01",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2188-2026",
@@ -7893,7 +8371,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8893,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-30 20:01"
+  "data_elaborazione": "2026-10-30 20:01",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2183-2026",
@@ -7928,7 +8408,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12247,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-29 20:22"
+  "data_elaborazione": "2026-10-29 20:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2182-2026",
@@ -7963,7 +8445,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11127,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-29 20:22"
+  "data_elaborazione": "2026-10-29 20:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2176-2026",
@@ -8055,7 +8539,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 54246,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:27"
+  "data_elaborazione": "2026-10-28 20:27",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2175-2026",
@@ -8095,7 +8581,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8442,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:28"
+  "data_elaborazione": "2026-10-28 20:28",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2174-2026",
@@ -8135,7 +8623,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8565,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:28"
+  "data_elaborazione": "2026-10-28 20:28",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2173-2026",
@@ -8175,7 +8665,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8377,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:29"
+  "data_elaborazione": "2026-10-28 20:29",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2171-2026",
@@ -8215,7 +8707,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8400,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:30"
+  "data_elaborazione": "2026-10-28 20:30",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2167-2026",
@@ -8267,7 +8761,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8183,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:31"
+  "data_elaborazione": "2026-10-28 20:31",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2166-2026",
@@ -8302,7 +8798,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8257,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:31"
+  "data_elaborazione": "2026-10-28 20:31",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2165-2026",
@@ -8337,7 +8835,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 5728,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:32"
+  "data_elaborazione": "2026-10-28 20:32",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2164-2026",
@@ -8377,7 +8877,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6024,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-28 20:32"
+  "data_elaborazione": "2026-10-28 20:32",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2162-2026",
@@ -8425,7 +8927,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6317,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-27 20:08"
+  "data_elaborazione": "2026-10-27 20:08",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2161-2026",
@@ -8460,7 +8964,13 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7380,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-27 20:09"
+  "data_elaborazione": "2026-10-27 20:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/2363",
+   "2026/1905",
+   "2026/1414"
+  ]
  },
  {
   "id": "liquidazione-2160-2026",
@@ -8495,7 +9005,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8305,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-27 20:09"
+  "data_elaborazione": "2026-10-27 20:09",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2156-2026",
@@ -8535,7 +9047,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9578,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:38"
+  "data_elaborazione": "2026-10-26 20:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2155-2026",
@@ -8575,7 +9089,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7936,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:38"
+  "data_elaborazione": "2026-10-26 20:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2154-2026",
@@ -8615,7 +9131,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6940,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:38"
+  "data_elaborazione": "2026-10-26 20:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2153-2026",
@@ -8655,7 +9173,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6776,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:39"
+  "data_elaborazione": "2026-10-26 20:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2150-2026",
@@ -8690,7 +9210,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10021,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:39"
+  "data_elaborazione": "2026-10-26 20:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2149-2026",
@@ -8725,7 +9247,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8846,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:39"
+  "data_elaborazione": "2026-10-26 20:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2148-2026",
@@ -8760,7 +9284,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10777,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:40"
+  "data_elaborazione": "2026-10-26 20:40",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2147-2026",
@@ -8795,7 +9321,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10406,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:40"
+  "data_elaborazione": "2026-10-26 20:40",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2146-2026",
@@ -8830,7 +9358,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9130,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:41"
+  "data_elaborazione": "2026-10-26 20:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2145-2026",
@@ -8865,7 +9395,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8633,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:41"
+  "data_elaborazione": "2026-10-26 20:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2144-2026",
@@ -8900,7 +9432,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9989,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:41"
+  "data_elaborazione": "2026-10-26 20:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2143-2026",
@@ -8940,7 +9474,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8643,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:42"
+  "data_elaborazione": "2026-10-26 20:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2142-2026",
@@ -8975,7 +9511,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8856,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:42"
+  "data_elaborazione": "2026-10-26 20:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2141-2026",
@@ -9015,7 +9553,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8646,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-26 20:42"
+  "data_elaborazione": "2026-10-26 20:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2140-2026",
@@ -9055,7 +9595,11 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9472,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:21"
+  "data_elaborazione": "2026-10-23 19:21",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/2068"
+  ]
  },
  {
   "id": "determinazione-2139-2026",
@@ -9095,7 +9639,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9244,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:22"
+  "data_elaborazione": "2026-10-23 19:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2138-2026",
@@ -9135,7 +9681,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12285,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:22"
+  "data_elaborazione": "2026-10-23 19:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2137-2026",
@@ -9170,7 +9718,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 14372,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:22"
+  "data_elaborazione": "2026-10-23 19:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2136-2026",
@@ -9205,7 +9755,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 21063,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:23"
+  "data_elaborazione": "2026-10-23 19:23",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2135-2026",
@@ -9240,7 +9792,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8301,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:23"
+  "data_elaborazione": "2026-10-23 19:23",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2134-2026",
@@ -9275,7 +9829,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9166,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:24"
+  "data_elaborazione": "2026-10-23 19:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2133-2026",
@@ -9310,7 +9866,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9189,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:24"
+  "data_elaborazione": "2026-10-23 19:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2132-2026",
@@ -9345,7 +9903,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9510,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-23 19:25"
+  "data_elaborazione": "2026-10-23 19:25",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2130-2026",
@@ -9380,7 +9940,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11282,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:18"
+  "data_elaborazione": "2026-10-22 19:18",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2129-2026",
@@ -9420,7 +9982,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7908,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:18"
+  "data_elaborazione": "2026-10-22 19:18",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2128-2026",
@@ -9460,7 +10024,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8019,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:18"
+  "data_elaborazione": "2026-10-22 19:18",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2126-2026",
@@ -9495,7 +10061,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18503,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:19"
+  "data_elaborazione": "2026-10-22 19:19",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2125-2026",
@@ -9530,7 +10098,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 41490,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:20"
+  "data_elaborazione": "2026-10-22 19:20",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2124-2026",
@@ -9565,7 +10135,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18126,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:20"
+  "data_elaborazione": "2026-10-22 19:20",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2123-2026",
@@ -9600,7 +10172,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11196,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:20"
+  "data_elaborazione": "2026-10-22 19:20",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2122-2026",
@@ -9635,7 +10209,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8975,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:21"
+  "data_elaborazione": "2026-10-22 19:21",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2121-2026",
@@ -9675,7 +10251,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7523,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:21"
+  "data_elaborazione": "2026-10-22 19:21",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2120-2026",
@@ -9715,7 +10293,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7366,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:22"
+  "data_elaborazione": "2026-10-22 19:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2119-2026",
@@ -9750,7 +10330,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18192,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-22 19:22"
+  "data_elaborazione": "2026-10-22 19:22",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2113-2026",
@@ -9785,7 +10367,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7263,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-21 19:23"
+  "data_elaborazione": "2026-10-21 19:23",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2112-2026",
@@ -9820,7 +10404,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9058,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-21 19:23"
+  "data_elaborazione": "2026-10-21 19:23",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2111-2026",
@@ -9860,7 +10446,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7467,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-21 19:23"
+  "data_elaborazione": "2026-10-21 19:23",
+  "beneficiario_generico": false
  },
  {
   "id": "liquidazione-2110-2026",
@@ -9895,7 +10482,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11210,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-20 19:24"
+  "data_elaborazione": "2026-10-20 19:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2109-2026",
@@ -9930,7 +10519,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8996,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-20 19:24"
+  "data_elaborazione": "2026-10-20 19:24",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2108-2026",
@@ -9965,7 +10556,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10546,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-20 19:25"
+  "data_elaborazione": "2026-10-20 19:25",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2099-2026",
@@ -10005,7 +10598,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18102,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-20 19:25"
+  "data_elaborazione": "2026-10-20 19:25",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2098-2026",
@@ -10045,7 +10640,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8979,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-20 19:26"
+  "data_elaborazione": "2026-10-20 19:26",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2096-2026",
@@ -10080,7 +10677,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9796,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-19 20:38"
+  "data_elaborazione": "2026-10-19 20:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2095-2026",
@@ -10115,7 +10714,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9162,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-19 20:38"
+  "data_elaborazione": "2026-10-19 20:38",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2094-2026",
@@ -10150,7 +10751,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9026,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-19 20:39"
+  "data_elaborazione": "2026-10-19 20:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2093-2026",
@@ -10185,7 +10788,11 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9950,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-19 20:39"
+  "data_elaborazione": "2026-10-19 20:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/1370"
+  ]
  },
  {
   "id": "liquidazione-2092-2026",
@@ -10220,7 +10827,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9072,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-16 18:51"
+  "data_elaborazione": "2026-10-16 18:51",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2091-2026",
@@ -10255,7 +10864,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8119,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-16 18:52"
+  "data_elaborazione": "2026-10-16 18:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2090-2026",
@@ -10290,7 +10901,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8591,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-16 18:52"
+  "data_elaborazione": "2026-10-16 18:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2089-2026",
@@ -10325,7 +10938,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8389,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-16 18:52"
+  "data_elaborazione": "2026-10-16 18:52",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2088-2026",
@@ -10360,7 +10975,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8160,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-16 18:53"
+  "data_elaborazione": "2026-10-16 18:53",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2087-2026",
@@ -10400,7 +11017,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 17830,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:16"
+  "data_elaborazione": "2026-10-15 19:16",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2086-2026",
@@ -10440,7 +11059,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 17197,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:16"
+  "data_elaborazione": "2026-10-15 19:16",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2084-2026",
@@ -10475,7 +11096,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12761,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:17"
+  "data_elaborazione": "2026-10-15 19:17",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2083-2026",
@@ -10510,7 +11133,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10598,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:17"
+  "data_elaborazione": "2026-10-15 19:17",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2082-2026",
@@ -10545,7 +11170,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10653,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:17"
+  "data_elaborazione": "2026-10-15 19:17",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2081-2026",
@@ -10585,7 +11212,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 19843,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:18"
+  "data_elaborazione": "2026-10-15 19:18",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2080-2026",
@@ -10625,7 +11254,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7630,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:19"
+  "data_elaborazione": "2026-10-15 19:19",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2079-2026",
@@ -10665,7 +11296,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7549,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:19"
+  "data_elaborazione": "2026-10-15 19:19",
+  "beneficiario_generico": false
  },
  {
   "id": "determinazione-2078-2026",
@@ -10700,7 +11332,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8492,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:19"
+  "data_elaborazione": "2026-10-15 19:19",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2077-2026",
@@ -10740,7 +11374,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8510,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:20"
+  "data_elaborazione": "2026-10-15 19:20",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2076-2026",
@@ -10775,7 +11411,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 18650,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-15 19:20"
+  "data_elaborazione": "2026-10-15 19:20",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2073-2026",
@@ -10815,7 +11453,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7676,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:30"
+  "data_elaborazione": "2026-10-14 19:30",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2072-2026",
@@ -10850,7 +11490,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9060,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:30"
+  "data_elaborazione": "2026-10-14 19:30",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2069-2026",
@@ -10894,7 +11536,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8286,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:30"
+  "data_elaborazione": "2026-10-14 19:30",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2068-2026",
@@ -10934,7 +11578,11 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9484,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:31"
+  "data_elaborazione": "2026-10-14 19:31",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/2140"
+  ]
  },
  {
   "id": "determinazione-2067-2026",
@@ -10978,7 +11626,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7657,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:32"
+  "data_elaborazione": "2026-10-14 19:32",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2066-2026",
@@ -11018,7 +11668,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10426,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:32"
+  "data_elaborazione": "2026-10-14 19:32",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2065-2026",
@@ -11053,7 +11705,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 15515,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:33"
+  "data_elaborazione": "2026-10-14 19:33",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2064-2026",
@@ -11093,7 +11747,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8014,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:33"
+  "data_elaborazione": "2026-10-14 19:33",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2063-2026",
@@ -11128,7 +11784,18 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10368,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:33"
+  "data_elaborazione": "2026-10-14 19:33",
+  "beneficiario_generico": false,
+  "atti_gemelli": [
+   "2026/2261",
+   "2026/1903",
+   "2026/1427",
+   "2026/1236",
+   "2026/897",
+   "2026/761",
+   "2026/724",
+   "2026/711"
+  ]
  },
  {
   "id": "liquidazione-2061-2026",
@@ -11163,7 +11830,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7128,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:34"
+  "data_elaborazione": "2026-10-14 19:34",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2060-2026",
@@ -11198,7 +11867,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 11821,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:34"
+  "data_elaborazione": "2026-10-14 19:34",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2059-2026",
@@ -11233,7 +11904,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10883,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:34"
+  "data_elaborazione": "2026-10-14 19:34",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2058-2026",
@@ -11268,7 +11941,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8364,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:35"
+  "data_elaborazione": "2026-10-14 19:35",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2057-2026",
@@ -11303,7 +11978,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9891,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-14 19:35"
+  "data_elaborazione": "2026-10-14 19:35",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2055-2026",
@@ -11338,7 +12015,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8066,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:44"
+  "data_elaborazione": "2026-10-13 20:44",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2054-2026",
@@ -11373,7 +12052,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10452,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:44"
+  "data_elaborazione": "2026-10-13 20:44",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2053-2026",
@@ -11408,7 +12089,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8400,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:45"
+  "data_elaborazione": "2026-10-13 20:45",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2052-2026",
@@ -11443,7 +12126,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8429,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:45"
+  "data_elaborazione": "2026-10-13 20:45",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2051-2026",
@@ -11478,7 +12163,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8491,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:46"
+  "data_elaborazione": "2026-10-13 20:46",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2050-2026",
@@ -11513,7 +12200,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8081,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:46"
+  "data_elaborazione": "2026-10-13 20:46",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2048-2026",
@@ -11548,7 +12237,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8475,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:46"
+  "data_elaborazione": "2026-10-13 20:46",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2047-2026",
@@ -11583,7 +12274,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8473,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:47"
+  "data_elaborazione": "2026-10-13 20:47",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2046-2026",
@@ -11618,7 +12311,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9687,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:47"
+  "data_elaborazione": "2026-10-13 20:47",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2045-2026",
@@ -11653,7 +12348,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9559,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:48"
+  "data_elaborazione": "2026-10-13 20:48",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2044-2026",
@@ -11693,7 +12390,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9991,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:48"
+  "data_elaborazione": "2026-10-13 20:48",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2043-2026",
@@ -11753,7 +12452,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10841,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:49"
+  "data_elaborazione": "2026-10-13 20:49",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2041-2026",
@@ -11797,7 +12498,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7569,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-13 20:49"
+  "data_elaborazione": "2026-10-13 20:49",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2040-2026",
@@ -11832,7 +12535,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6932,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-12 10:39"
+  "data_elaborazione": "2026-10-12 10:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2039-2026",
@@ -11867,7 +12572,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6914,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-12 10:39"
+  "data_elaborazione": "2026-10-12 10:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2038-2026",
@@ -11902,7 +12609,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8748,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-12 10:39"
+  "data_elaborazione": "2026-10-12 10:39",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2037-2026",
@@ -11954,7 +12663,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 5581,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-12 10:40"
+  "data_elaborazione": "2026-10-12 10:40",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2036-2026",
@@ -11998,7 +12709,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7959,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-12 10:40"
+  "data_elaborazione": "2026-10-12 10:40",
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2035-2026",
@@ -12033,7 +12746,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 6545,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-12 10:41"
+  "data_elaborazione": "2026-10-12 10:41",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2030-2026",
@@ -12073,7 +12788,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 10755,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-08 20:43"
+  "data_elaborazione": "2026-10-08 20:43",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2022-2026",
@@ -12108,7 +12825,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8951,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-08 20:44"
+  "data_elaborazione": "2026-10-08 20:44",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2021-2026",
@@ -12143,7 +12862,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 12569,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-08 20:44"
+  "data_elaborazione": "2026-10-08 20:44",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2016-2026",
@@ -12178,7 +12899,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 9281,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-07 20:42"
+  "data_elaborazione": "2026-10-07 20:42",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2014-2026",
@@ -12218,7 +12941,8 @@
   "versione_estrazione": 4,
   "caratteri_testo": 7040,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-07 20:42"
+  "data_elaborazione": "2026-10-07 20:42",
+  "beneficiario_generico": false
  },
  {
   "id": "liquidazione-2012-2026",
@@ -12258,7 +12982,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8678,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-07 20:43"
+  "data_elaborazione": "2026-10-07 20:43",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2010-2026",
@@ -12293,7 +13019,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8311,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-07 20:43"
+  "data_elaborazione": "2026-10-07 20:43",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2009-2026",
@@ -12328,7 +13056,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8808,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-07 20:44"
+  "data_elaborazione": "2026-10-07 20:44",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2008-2026",
@@ -12363,7 +13093,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 8849,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-07 20:44"
+  "data_elaborazione": "2026-10-07 20:44",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2007-2026",
@@ -12398,7 +13130,9 @@
   "versione_estrazione": 4,
   "caratteri_testo": 19353,
   "fonte": "albo",
-  "data_elaborazione": "2026-10-07 20:45"
+  "data_elaborazione": "2026-10-07 20:45",
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2006-2026",
@@ -12439,7 +13173,9 @@
   "caratteri_testo": 8754,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:33",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2005-2026",
@@ -12475,7 +13211,9 @@
   "caratteri_testo": 15381,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:34",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2003-2026",
@@ -12511,7 +13249,9 @@
   "caratteri_testo": 8250,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:34",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2002-2026",
@@ -12572,7 +13312,9 @@
   "caratteri_testo": 13120,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:35",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-2001-2026",
@@ -12613,7 +13355,9 @@
   "caratteri_testo": 5661,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:35",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-2000-2026",
@@ -12654,7 +13398,9 @@
   "caratteri_testo": 15746,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:35",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1999-2026",
@@ -12695,7 +13441,9 @@
   "caratteri_testo": 7516,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:35",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1993-2026",
@@ -12731,7 +13479,9 @@
   "caratteri_testo": 7600,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:36",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1992-2026",
@@ -12767,7 +13517,9 @@
   "caratteri_testo": 24982,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:37",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1981-2026",
@@ -12816,7 +13568,9 @@
   "caratteri_testo": 9978,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:37",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1980-2026",
@@ -12857,7 +13611,9 @@
   "caratteri_testo": 10932,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:38",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1979-2026",
@@ -12898,7 +13654,9 @@
   "caratteri_testo": 8196,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:38",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1978-2026",
@@ -12939,7 +13697,9 @@
   "caratteri_testo": 8474,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:38",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1977-2026",
@@ -12980,7 +13740,9 @@
   "caratteri_testo": 8424,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:39",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1976-2026",
@@ -13016,7 +13778,9 @@
   "caratteri_testo": 8442,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:39",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1975-2026",
@@ -13057,7 +13821,9 @@
   "caratteri_testo": 9467,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:39",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1974-2026",
@@ -13098,7 +13864,9 @@
   "caratteri_testo": 8376,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:40",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1973-2026",
@@ -13134,7 +13902,9 @@
   "caratteri_testo": 8458,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:40",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1972-2026",
@@ -13175,7 +13945,9 @@
   "caratteri_testo": 7480,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:41",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1967-2026",
@@ -13216,7 +13988,9 @@
   "caratteri_testo": 5475,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:41",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1966-2026",
@@ -13257,7 +14031,9 @@
   "caratteri_testo": 15833,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:42",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1965-2026",
@@ -13298,7 +14074,9 @@
   "caratteri_testo": 8954,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:42",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1964-2026",
@@ -13339,7 +14117,9 @@
   "caratteri_testo": 10588,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:43",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1955-2026",
@@ -13375,7 +14155,9 @@
   "caratteri_testo": 7462,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:43",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1954-2026",
@@ -13420,7 +14202,9 @@
   "caratteri_testo": 7895,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:43",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1953-2026",
@@ -13461,7 +14245,9 @@
   "caratteri_testo": 9817,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:44",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1952-2026",
@@ -13499,7 +14285,9 @@
   "data_elaborazione": "2026-10-06 10:44",
   "testo_disponibile": true,
   "regola_importo": "importo complessivo, lordo dichiarato",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1951-2026",
@@ -13540,7 +14328,9 @@
   "caratteri_testo": 12742,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:45",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1950-2026",
@@ -13576,7 +14366,9 @@
   "caratteri_testo": 6566,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:45",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1948-2026",
@@ -13617,7 +14409,9 @@
   "caratteri_testo": 10744,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:45",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1945-2026",
@@ -13658,7 +14452,9 @@
   "caratteri_testo": 8452,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:46",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1943-2026",
@@ -13699,7 +14495,9 @@
   "caratteri_testo": 8951,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:46",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1941-2026",
@@ -13748,7 +14546,9 @@
   "caratteri_testo": 11225,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:47",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1940-2026",
@@ -13801,7 +14601,9 @@
   "caratteri_testo": 12489,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:47",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1939-2026",
@@ -13848,7 +14650,9 @@
   "data_elaborazione": "2026-10-06 10:47",
   "testo_disponibile": true,
   "regola_importo": "prospetto di liquidazione (6 righe)",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1938-2026",
@@ -13889,7 +14693,9 @@
   "caratteri_testo": 17062,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:48",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1937-2026",
@@ -13927,7 +14733,9 @@
   "data_elaborazione": "2026-10-06 10:49",
   "testo_disponibile": true,
   "regola_importo": "importo complessivo, lordo dichiarato",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1936-2026",
@@ -13968,7 +14776,9 @@
   "caratteri_testo": 6285,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:49",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1935-2026",
@@ -14006,7 +14816,9 @@
   "data_elaborazione": "2026-10-06 10:49",
   "testo_disponibile": true,
   "regola_importo": "importo complessivo, lordo dichiarato",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1934-2026",
@@ -14042,7 +14854,9 @@
   "caratteri_testo": 11697,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:50",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1933-2026",
@@ -14083,7 +14897,9 @@
   "caratteri_testo": 7856,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:50",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1930-2026",
@@ -14134,7 +14950,9 @@
   "data_elaborazione": "2026-10-06 10:51",
   "testo_disponibile": true,
   "regola_importo": "prospetto di liquidazione (9 righe)",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "beneficiario_generico": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1929-2026",
@@ -14170,7 +14988,9 @@
   "caratteri_testo": 11005,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:51",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1928-2026",
@@ -14211,7 +15031,9 @@
   "caratteri_testo": 10109,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:52",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1927-2026",
@@ -14252,7 +15074,9 @@
   "caratteri_testo": 8534,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:52",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1926-2026",
@@ -14290,7 +15114,9 @@
   "data_elaborazione": "2026-10-06 10:52",
   "testo_disponibile": true,
   "regola_importo": "importo complessivo, lordo dichiarato",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1925-2026",
@@ -14328,7 +15154,9 @@
   "data_elaborazione": "2026-10-06 10:53",
   "testo_disponibile": true,
   "regola_importo": "importo complessivo, lordo dichiarato",
-  "importo_incerto": true
+  "importo_incerto": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1924-2026",
@@ -14366,7 +15194,9 @@
   "data_elaborazione": "2026-10-06 10:53",
   "testo_disponibile": true,
   "regola_importo": "importo complessivo, lordo dichiarato",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1923-2026",
@@ -14407,7 +15237,9 @@
   "caratteri_testo": 4801,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 10:54",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1922-2026",
@@ -14445,7 +15277,9 @@
   "data_elaborazione": "2026-10-06 10:54",
   "testo_disponibile": true,
   "regola_importo": "importo complessivo, lordo dichiarato",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1921-2026",
@@ -14488,7 +15322,9 @@
   "data_elaborazione": "2026-10-06 12:08",
   "regola_importo": "impegno del dispositivo",
   "importo_incerto": false,
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1920-2026",
@@ -14529,7 +15365,9 @@
   "caratteri_testo": 6360,
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 12:08",
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "beneficiario_generico": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1919-2026",
@@ -14848,6 +15686,7 @@
   "data_elaborazione": "2026-10-06 12:12",
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2249",
    "2026/1441"
   ],
   "testo_disponibile": true
@@ -14928,6 +15767,8 @@
   "data_elaborazione": "2026-10-06 12:13",
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2363",
+   "2026/2161",
    "2026/1414"
   ],
   "testo_disponibile": true
@@ -14968,6 +15809,8 @@
   "data_elaborazione": "2026-10-06 12:13",
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2261",
+   "2026/2063",
    "2026/1427",
    "2026/1236",
    "2026/897",
@@ -15963,7 +16806,9 @@
   "fonte": "albo",
   "data_elaborazione": "2026-10-06 12:27",
   "beneficiario_generico": false,
-  "atti_gemelli": null,
+  "atti_gemelli": [
+   "2026/2335"
+  ],
   "testo_disponibile": true
  },
  {
@@ -16456,6 +17301,7 @@
   "data_elaborazione": "2026-08-13 16:15",
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2315",
    "2026/1100"
   ],
   "regola_importo": "totale dell'intervento",
@@ -18764,7 +19610,7 @@
   "data_elaborazione": "2026-07-29 17:24",
   "e_rimodulazione": false,
   "importo_verificato": false,
-  "beneficiario_generico": false,
+  "beneficiario_generico": true,
   "atti_gemelli": null,
   "regola_importo": "prospetto di liquidazione (40 righe)",
   "importo_incerto": false
@@ -20559,7 +21405,9 @@
   "e_rimodulazione": false,
   "importo_verificato": true,
   "beneficiario_generico": false,
-  "atti_gemelli": null,
+  "atti_gemelli": [
+   "2026/2434"
+  ],
   "regola_importo": "somma di 1 righe di tabella",
   "importo_incerto": false
  },
@@ -20637,6 +21485,7 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2247",
    "2026/1416"
   ],
   "regola_importo": "importo complessivo",
@@ -21143,7 +21992,9 @@
   "e_rimodulazione": false,
   "importo_verificato": true,
   "beneficiario_generico": false,
-  "atti_gemelli": null,
+  "atti_gemelli": [
+   "2026/2250"
+  ],
   "regola_importo": "somma di 1 righe di tabella",
   "importo_incerto": false
  },
@@ -21185,6 +22036,7 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2249",
    "2026/1907"
   ],
   "regola_importo": "prospetto di liquidazione (3 righe)",
@@ -21577,6 +22429,8 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2261",
+   "2026/2063",
    "2026/1903",
    "2026/1236",
    "2026/897",
@@ -22022,6 +22876,7 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2247",
    "2026/1460"
   ],
   "regola_importo": "prospetto di liquidazione (9 righe)",
@@ -22110,6 +22965,8 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2363",
+   "2026/2161",
    "2026/1905"
   ],
   "regola_importo": "somma di 1 righe di tabella",
@@ -22147,7 +23004,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1397-2026",
@@ -22804,7 +23662,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1380-2026",
@@ -22906,7 +23765,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": true
+  "importo_incerto": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1374-2026",
@@ -22974,7 +23834,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1372-2026",
@@ -23008,7 +23869,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1371-2026",
@@ -23042,7 +23904,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1370-2026",
@@ -23076,7 +23939,10 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": [
+   "2026/2093"
+  ]
  },
  {
   "id": "liquidazione-1369-2026",
@@ -23110,7 +23976,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1368-2026",
@@ -23144,7 +24011,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1358-2026",
@@ -23178,7 +24046,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1357-2026",
@@ -23212,7 +24081,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1356-2026",
@@ -23246,7 +24116,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1355-2026",
@@ -23280,7 +24151,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": true
+  "importo_incerto": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1348-2026",
@@ -23314,7 +24186,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1347-2026",
@@ -23348,7 +24221,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1346-2026",
@@ -23454,7 +24328,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1340-2026",
@@ -23488,7 +24363,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": true
+  "importo_incerto": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1339-2026",
@@ -23522,7 +24398,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1337-2026",
@@ -23556,7 +24433,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1336-2026",
@@ -23590,7 +24468,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1335-2026",
@@ -23624,7 +24503,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1334-2026",
@@ -23658,7 +24538,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": true,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": true
+  "importo_incerto": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1333-2026",
@@ -23692,7 +24573,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": true
+  "importo_incerto": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1332-2026",
@@ -23726,7 +24608,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1331-2026",
@@ -23760,7 +24643,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": true
+  "importo_incerto": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1330-2026",
@@ -23794,7 +24678,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1329-2026",
@@ -23828,7 +24713,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1328-2026",
@@ -23862,7 +24748,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1326-2026",
@@ -23896,7 +24783,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1325-2026",
@@ -23930,7 +24818,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": true,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1323-2026",
@@ -23964,7 +24853,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1322-2026",
@@ -23998,7 +24888,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1321-2026",
@@ -24032,7 +24923,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": true
+  "importo_incerto": true,
+  "atti_gemelli": null
  },
  {
   "id": "liquidazione-1320-2026",
@@ -24066,7 +24958,8 @@
   "e_rimodulazione": false,
   "beneficiario_generico": false,
   "regola_importo": "testo non disponibile",
-  "importo_incerto": false
+  "importo_incerto": false,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-1306-2026",
@@ -24748,6 +25641,8 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2261",
+   "2026/2063",
    "2026/1903",
    "2026/1427",
    "2026/897",
@@ -26390,6 +27285,7 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2315",
    "2026/1629"
   ],
   "regola_importo": "totale dell'intervento",
@@ -27699,6 +28595,8 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2261",
+   "2026/2063",
    "2026/1903",
    "2026/1427",
    "2026/1236",
@@ -28802,6 +29700,8 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2261",
+   "2026/2063",
    "2026/1903",
    "2026/1427",
    "2026/1236",
@@ -29191,6 +30091,8 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2261",
+   "2026/2063",
    "2026/1903",
    "2026/1427",
    "2026/1236",
@@ -29306,6 +30208,8 @@
   "importo_verificato": true,
   "beneficiario_generico": false,
   "atti_gemelli": [
+   "2026/2261",
+   "2026/2063",
    "2026/1903",
    "2026/1427",
    "2026/1236",
@@ -31718,7 +32622,7 @@
   "data_elaborazione": "2026-10-06 12:35",
   "e_rimodulazione": false,
   "importo_verificato": true,
-  "beneficiario_generico": true,
+  "beneficiario_generico": false,
   "atti_gemelli": null,
   "regola_importo": "importo complessivo",
   "importo_incerto": false,
@@ -32714,7 +33618,7 @@
   "data_elaborazione": "2026-10-06 12:39",
   "e_rimodulazione": false,
   "importo_verificato": true,
-  "beneficiario_generico": false,
+  "beneficiario_generico": true,
   "atti_gemelli": null,
   "regola_importo": "valore verificato nel testo, regola non identificata",
   "importo_incerto": true,
@@ -32778,7 +33682,7 @@
   "data_elaborazione": "2026-10-06 12:39",
   "e_rimodulazione": false,
   "importo_verificato": true,
-  "beneficiario_generico": false,
+  "beneficiario_generico": true,
   "atti_gemelli": null,
   "regola_importo": "importo complessivo",
   "importo_incerto": false,
@@ -34505,7 +35409,7 @@
   "data_elaborazione": "2026-10-07 08:18",
   "e_rimodulazione": true,
   "importo_verificato": true,
-  "beneficiario_generico": false,
+  "beneficiario_generico": true,
   "atti_gemelli": [
    "2026/49"
   ],
@@ -34589,7 +35493,7 @@
   "data_elaborazione": "2026-10-07 08:19",
   "e_rimodulazione": false,
   "importo_verificato": true,
-  "beneficiario_generico": false,
+  "beneficiario_generico": true,
   "atti_gemelli": [
    "2026/53"
   ],
@@ -34648,7 +35552,8 @@
   "importo_primo_anno": 110.0,
   "iva_inclusa": false,
   "versione_estrazione": 4,
-  "testo_disponibile": true
+  "testo_disponibile": true,
+  "atti_gemelli": null
  },
  {
   "id": "determinazione-045-2026",
